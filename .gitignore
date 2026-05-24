@@ -1,0 +1,26 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+!environments/**/*.tfvars
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Terraform lock
+.terraform.lock.hcl
+.terraform
+
+# Environment
+.env
+.env.local
+
+# OS
+*.pem
+*.pub
